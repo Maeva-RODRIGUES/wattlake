@@ -5,7 +5,7 @@
 
 # Tag for readability, digest for reproducibility: a tag can be rebuilt upstream,
 # the digest always designates the image that was tested.
-FROM python:3.13.17-slim@sha256:d98cc29d3266e535dd9da1099688d9cb3ca4753813571e071763d17725460962
+FROM python:3.13.18-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
 
 # Links the image published on ghcr.io to its repository.
 LABEL org.opencontainers.image.source="https://github.com/Maeva-RODRIGUES/wattlake"
